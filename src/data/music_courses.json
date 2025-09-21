@@ -1,0 +1,104 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Piano for Beginners",
+      "slug": "piano-for-beginners",
+      "description": "Start your musical journey with foundational piano skills taught by an expert.",
+      "price": 119.99,
+      "instructor": "Grace Lee",
+      "isFeatured": false,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Classical Music Appreciation",
+      "slug": "classical-music-appreciation",
+      "description": "Explore the history and masterpieces of classical music from Bach to Beethoven.",
+      "price": 79.99,
+      "instructor": "Sophia Brown",
+      "isFeatured": false,
+      "image": "/courses/classical-music.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Jazz Improvisation",
+      "slug": "jazz-improvisation",
+      "description": "Learn to improvise and create soulful jazz solos with practical techniques.",
+      "price": 149.99,
+      "instructor": "Miles Carter",
+      "isFeatured": true,
+      "image": "/courses/jazz.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Electronic Music Production",
+      "slug": "electronic-music-production",
+      "description": "Produce professional electronic tracks using modern DAWs and synthesizers.",
+      "price": 199.99,
+      "instructor": "Liam Scott",
+      "isFeatured": true,
+      "image": "/courses/electronic.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Advanced Vocal Training",
+      "slug": "advanced-vocal-training",
+      "description": "Strengthen your vocal range, control, and performance techniques.",
+      "price": 129.99,
+      "instructor": "Ella Rivera",
+      "isFeatured": false,
+      "image": "/courses/vocals.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Music Theory Essentials",
+      "slug": "music-theory-essentials",
+      "description": "Understand scales, chords, and harmony to enhance your musical creativity.",
+      "price": 89.99,
+      "instructor": "David Green",
+      "isFeatured": false,
+      "image": "/courses/theory.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Songwriting Masterclass",
+      "slug": "songwriting-masterclass",
+      "description": "Craft powerful lyrics and melodies to create memorable songs.",
+      "price": 159.99,
+      "instructor": "Rachel King",
+      "isFeatured": true,
+      "image": "/courses/songwriting.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Drumming for Beginners",
+      "slug": "drumming-for-beginners",
+      "description": "Develop rhythm and timing while learning basic drumming techniques.",
+      "price": 109.99,
+      "instructor": "Noah Brooks",
+      "isFeatured": false,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Blues Guitar Techniques",
+      "slug": "blues-guitar-techniques",
+      "description": "Discover the techniques of blues guitar to add soul and depth to your playing.",
+      "price": 189.99,
+      "instructor": "Ethan Moore",
+      "isFeatured": true,
+      "image": "/courses/blues.jpg"
+    }
+  ]
+}
